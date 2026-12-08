@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:05:17+00:00",
+ "generated_at": "2026-12-08T01:05:08+00:00",
  "owner": "monkey-sking",
  "days": [
   "2026-10-26",
@@ -44,7 +44,8 @@
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "repos": [
   "Aether",
@@ -79,6 +80,7 @@
   "dsh-plugin-peer-link",
   "dsh-sidebar-tidy",
   "edge-checkin-bot",
+  "ego-gemini-sidepanel",
   "feishu-doc-outline-enhancer",
   "game-wiki",
   "garmin-sync",
