@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:05:07+00:00",
+ "generated_at": "2026-12-10T01:05:15+00:00",
  "owner": "monkey-sking",
  "days": [
   "2026-10-26",
@@ -46,7 +46,8 @@
   "2026-12-06",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "repos": [
   "Aether",
@@ -85,6 +86,7 @@
   "feishu-doc-outline-enhancer",
   "game-wiki",
   "garmin-sync",
+  "gemini-app-delegate",
   "lingvist",
   "loon-dsh-sync",
   "loon-scripts-public",
